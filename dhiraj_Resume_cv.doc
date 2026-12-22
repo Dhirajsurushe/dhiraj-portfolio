@@ -1,0 +1,165 @@
+<html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:w='urn:schemas-microsoft-com:office:word' xmlns='http://www.w3.org/TR/REC-html40'>
+<head>
+<meta charset="utf-8">
+<title>Dhiraj Surushe Resume</title>
+<!--[if gte mso 9]>
+<xml>
+<w:WordDocument>
+<w:View>Print</w:View>
+<w:Zoom>100</w:Zoom>
+<w:DoNotOptimizeForBrowser/>
+</w:WordDocument>
+</xml>
+<![endif]-->
+<style>
+@page {
+    size: 8.5in 11.0in;
+    margin: 0.5in 0.5in 0.5in 0.5in;
+}
+body {
+    font-family: Calibri, Arial, sans-serif;
+    font-size: 10pt;
+    line-height: 1.25;
+    color: #222222;
+}
+h1 {
+    font-size: 18pt;
+    text-align: center;
+    margin: 0 0 4px 0;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+.contact {
+    text-align: center;
+    font-size: 9.5pt;
+    margin-bottom: 10px;
+}
+.contact a {
+    color: #0044cc;
+    text-decoration: underline;
+}
+h2 {
+    font-size: 11pt;
+    text-transform: uppercase;
+    border-bottom: 1.5px solid #333333;
+    padding-bottom: 2px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #111111;
+}
+.job-header {
+    margin-top: 6px;
+    margin-bottom: 2px;
+}
+.job-title {
+    font-weight: bold;
+    font-size: 10pt;
+}
+.job-sub {
+    font-style: italic;
+    color: #444444;
+}
+.job-date {
+    float: right;
+    font-style: italic;
+}
+ul {
+    margin: 2px 0 6px 18px;
+    padding: 0;
+}
+li {
+    margin-bottom: 2px;
+}
+</style>
+</head>
+<body>
+
+<h1>DHIRAJ SURUSHE</h1>
+<div class="contact">
+    Pune, Maharashtra, India | +91 9021893926 | dhirajsurushe34@gmail.com<br>
+    LinkedIn: <a href="https://www.linkedin.com/in/dhiraj-surushe">linkedin.com/in/dhiraj-surushe</a> | GitHub: <a href="https://github.com/dhirajsurushe34-bot">github.com/dhirajsurushe34-bot</a>
+</div>
+
+<h2>Professional Summary</h2>
+<p style="margin: 0 0 6px 0;">Analytical and detail-oriented Artificial Intelligence and Data Science undergraduate with practical experience in Python, SQL, Machine Learning, and Data Visualization. Skilled in building end-to-end predictive pipelines, executing exploratory data analysis (EDA), and creating interactive business intelligence dashboards using Power BI and Tableau. Experienced in transforming raw, unstructured datasets into actionable business insights. Seeking an entry-level Data Scientist, Data Analyst, or Machine Learning Engineer role.</p>
+
+<h2>Technical Skills</h2>
+<ul>
+    <li><strong>Programming Languages:</strong> Python, C, SQL (MySQL)</li>
+    <li><strong>Libraries & Frameworks:</strong> Pandas, NumPy, Scikit-learn, OpenCV, Matplotlib, Seaborn</li>
+    <li><strong>Data Analytics & BI:</strong> Power BI, Tableau, Advanced Excel (Pivot Tables, VLOOKUP, XLOOKUP, Data Modeling)</li>
+    <li><strong>Machine Learning & AI:</strong> Supervised Learning, Unsupervised Learning, Feature Engineering, Classification, Regression, Computer Vision, Prompt Engineering</li>
+    <li><strong>Core Competencies:</strong> Data Structures & Algorithms (DSA), Exploratory Data Analysis (EDA), Statistical Analysis, Model Evaluation</li>
+    <li><strong>Developer Tools:</strong> Git, GitHub, Jupyter Notebook, VS Code</li>
+</ul>
+
+<h2>Technical Projects</h2>
+
+<div class="job-header">
+    <span class="job-title">Prediction of Heart Disease Risk</span> | <span class="job-sub">Machine Learning</span><br>
+    <span class="job-sub">Technologies: Python, Scikit-learn, Pandas, NumPy, Matplotlib, Seaborn</span>
+</div>
+<ul>
+    <li>Built an end-to-end binary classification model on 1,000+ patient records to predict cardiovascular risk based on clinical indicators.</li>
+    <li>Conducted comprehensive exploratory data analysis (EDA), handling missing values, scaling features, and analyzing correlation heatmaps.</li>
+    <li>Trained and benchmarked Logistic Regression, Decision Trees, and Random Forest; achieved an 87% Recall score and 0.89 ROC-AUC, prioritizing false-negative reduction for healthcare safety.</li>
+</ul>
+
+<div class="job-header">
+    <span class="job-title">Sales Performance & Analytics Dashboard</span> | <span class="job-sub">Business Intelligence</span><br>
+    <span class="job-sub">Technologies: Power BI, SQL, Advanced Excel, Power Query</span>
+</div>
+<ul>
+    <li>Designed an interactive multi-page Power BI dashboard modeling 10,000+ transactional sales records to evaluate revenue and churn.</li>
+    <li>Wrote complex SQL queries and utilized Power Query to clean, normalize, and merge disparate datasets into a star-schema model.</li>
+    <li>Implemented dynamic DAX measures, KPI indicators, and drill-down filters to analyze regional margins, identifying top 20% revenue drivers.</li>
+</ul>
+
+<div class="job-header">
+    <span class="job-title">Gesture Controller & Personal Assistant</span> | <span class="job-sub">Computer Vision & Automation</span><br>
+    <span class="job-sub">Technologies: Python, OpenCV, MediaPipe, PyAutoGUI</span>
+</div>
+<ul>
+    <li>Engineered a real-time computer vision system tracking 21 hand landmarks at 30+ FPS via webcam to execute touchless OS commands.</li>
+    <li>Calculated Euclidean distance between fingertips to map hand movements dynamically to system volume and mouse cursor navigation.</li>
+    <li>Implemented automated thresholding and debounce logic to eliminate false triggers and reduce input latency to under 50ms.</li>
+</ul>
+
+<div class="job-header">
+    <span class="job-title">Smart Hospital Recommendation System</span> | <span class="job-sub">Applied Machine Learning</span><br>
+    <span class="job-sub">Technologies: Python, Scikit-learn, Pandas, TF-IDF Vectorization</span>
+</div>
+<ul>
+    <li>Developed a recommendation engine that matches user-inputted symptoms and location criteria with suitable healthcare facilities.</li>
+    <li>Applied natural language preprocessing (NLP) and Cosine Similarity to evaluate symptom descriptions against hospital department databases.</li>
+    <li>Filtered and ranked search results across 15+ specialties to produce top-5 relevant medical facilities based on proximity and rating.</li>
+</ul>
+
+<h2>Education</h2>
+<div class="job-header">
+    <span class="job-title">Bachelor of Technology (B.Tech) – Artificial Intelligence & Data Science</span><br>
+    Arvind Gavali College of Engineering, Satara | <em>Aug 2023 – Present (Expected: June 2027)</em>
+</div>
+<div class="job-header" style="margin-top: 4px;">
+    <span class="job-title">Higher Secondary Certificate (Class XII) – Science</span><br>
+    Art & Science Junior College, Mehkar | <em>Percentage: 74.67% (Completed: Feb 2023)</em>
+</div>
+<div class="job-header" style="margin-top: 4px;">
+    <span class="job-title">Secondary School Certificate (Class X)</span><br>
+    Madhyamik Vidyalaya, Changion | <em>Percentage: 76.20% (Completed: Apr 2021)</em>
+</div>
+
+<h2>Technical Training & Certifications</h2>
+<ul>
+    <li><strong>Data Science & Machine Learning Practical Training</strong> – Edureka (Jul 2024)</li>
+    <li><strong>Data Science & Analytics Training Program</strong> – Prime Point</li>
+    <li><strong>Career Essentials in Generative AI</strong> – Microsoft & LinkedIn</li>
+    <li><strong>SQL (Basic) Skills Certification</strong> – HackerRank</li>
+    <li><strong>Python (Basic) Skills Certification</strong> – HackerRank</li>
+    <li><strong>Excel and VBA for Data Analytics</strong> – Udemy</li>
+    <li><strong>Cybersecurity Fundamentals</strong> – YCMOU</li>
+</ul>
+
+</body>
+</html>
