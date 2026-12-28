@@ -15,7 +15,7 @@ You can also double-click `index.html` to preview it, although Live Server is re
 - `index.html` — page content and sections
 - `style.css` — dark navy and blue visual design
 - `script.js` — mobile navigation and current footer year
-- `assets/Dhiraj_Surushe_HQ_Resume.pdf` — original uploaded resume
+- `assets/Dhiraj_Surushe_Resume_01.pdf` — original uploaded resume
 
 ## Before publishing
 - Verify the dates and official names of all training/certification entries.
